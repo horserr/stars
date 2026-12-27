@@ -793,6 +793,7 @@
 
 ## TypeScript
 
+- [microsoft/codetour](https://github.com/microsoft/codetour) - VS Code extension that allows you to record and play back guided tours of codebases, directly within the editor.
 - [docker/vscode-extension](https://github.com/docker/vscode-extension) - Docker DX extension for Visual Studio Code
 - [anomalyco/models.dev](https://github.com/anomalyco/models.dev) - An open-source database of AI models.
 - [star-history/star-history](https://github.com/star-history/star-history) - The de facto GitHub star history graph.
