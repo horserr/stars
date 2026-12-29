@@ -494,6 +494,7 @@
 - [zsoltika/my-awesome-github-stars](https://github.com/zsoltika/my-awesome-github-stars) - A currated list of my GitHub stars
 - [datawhalechina/happy-figure](https://github.com/datawhalechina/happy-figure) - 🎨 把时间还给逻辑，用 AI 绘就你的科研故事
 - [woodwhales/woodwhales-fonts](https://github.com/woodwhales/woodwhales-fonts) - 优秀字体集锦
+- [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
 - [helloianneo/ian-handdrawn-ppt](https://github.com/helloianneo/ian-handdrawn-ppt) - 中文手绘技术 PPT 整页图像生成 Skill | 21:9 封面 + 16:9 正文配图 | PNG 输出
 - [catppuccin/sumatra-pdf](https://github.com/catppuccin/sumatra-pdf) - 📄 Soothing pastel theme for Sumatra PDF
 - [OfficeDev/office-fluent-ui-command-identifiers](https://github.com/OfficeDev/office-fluent-ui-command-identifiers) - Office Fluent User Interface Control Identifiers
@@ -591,7 +592,6 @@
 - [maguowei/starred](https://github.com/maguowei/starred) - Create and maintain your own Awesome-style list from GitHub stars!
 - [pre-commit/pre-commit](https://github.com/pre-commit/pre-commit) - A framework for managing and maintaining multi-language pre-commit hooks.
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) - Academic Research Skills for Claude Code: research → write → review → revise → finalize
-- [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
 - [cts198859/deeprl_network](https://github.com/cts198859/deeprl_network) - multi-agent deep reinforcement learning for networked system control.
 - [abetlen/llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp
 - [Reedbeta/git-partial-submodule](https://github.com/Reedbeta/git-partial-submodule) - Script for setting up and working with "partial" submodules (blobless clone, sparse checkout)
