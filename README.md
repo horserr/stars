@@ -56,6 +56,7 @@
 - [Visual Basic .NET](#visual-basic-net)
 - [Vue](#vue)
 - [Yacc](#yacc)
+- [Zig](#zig)
 
 ## AngelScript
 
@@ -150,7 +151,6 @@
 - [std-microblock/nilesoft-shell](https://github.com/std-microblock/nilesoft-shell) - Powerful context menu manager for Windows File Explorer
 - [deskflow/deskflow](https://github.com/deskflow/deskflow) - Share a single keyboard and mouse between multiple computers.
 - [ocornut/imgui](https://github.com/ocornut/imgui) - Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies
-- [aristocratos/btop](https://github.com/aristocratos/btop) - A monitor of resources
 - [duckdb/duckdb](https://github.com/duckdb/duckdb) - DuckDB is a high-performance analytical database system
 - [Tatsu-syo/noMeiryoUI](https://github.com/Tatsu-syo/noMeiryoUI) - No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11.
 - [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) - A lightweight, cross-platform remote desktop software with support for Web Client access
@@ -565,6 +565,7 @@
 
 ## Python
 
+- [Supervisor/supervisor](https://github.com/Supervisor/supervisor) - Supervisor process control system for Unix (supervisord)
 - [ericyangyu/PPO-for-Beginners](https://github.com/ericyangyu/PPO-for-Beginners) - A simple and well styled PPO implementation. Based on my Medium series: https://medium.com/@eyyu/coding-ppo-from-scratch-with-pytorch-part-1-4-613dfc1b14c8.
 - [luigipacheco/animaquina](https://github.com/luigipacheco/animaquina)
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - A CLI for interacting with Google Colab runtimes
@@ -685,6 +686,9 @@
 
 ## Rust
 
+- [dalance/procs](https://github.com/dalance/procs) - A modern replacement for ps written in Rust
+- [Nukesor/pueue](https://github.com/Nukesor/pueue) - :stars: Manage your shell commands.
+- [ClementTsang/bottom](https://github.com/ClementTsang/bottom) - Yet another cross-platform graphical process/system monitor.
 - [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) - A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.
 - [raine/aven](https://github.com/raine/aven) - A local-first task manager for power users and agents
 - [raine/claude-code-proxy](https://github.com/raine/claude-code-proxy) - Use Claude Code with your ChatGPT, Kimi, Cursor or Grok subscription via a local Anthropic-compatible proxy
@@ -744,7 +748,7 @@
 - [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system that is powerful and easy to learn.
 - [denoland/deno](https://github.com/denoland/deno) - A modern runtime for JavaScript and TypeScript.
 - [lapce/lapce](https://github.com/lapce/lapce) - Lightning-fast and Powerful Code Editor written in Rust
-- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.
 
 ## Shell
 
@@ -939,6 +943,10 @@
 ## Yacc
 
 - [IvanoBilenchi/flex-bison-example](https://github.com/IvanoBilenchi/flex-bison-example) - Sample parser (Flex + Bison), built via CMake
+
+## Zig
+
+- [cataggar/ghr](https://github.com/cataggar/ghr) - A toolkit for GitHub releases.
 
 ## License
 
